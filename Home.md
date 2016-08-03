@@ -12,3 +12,6 @@ The PeMS_Tools project addresses these issues. I have written everything with th
 
 ## Database-free Design
 The end users for the data output are planners and engineers across various agencies and companies. These users may have different internal database systems and / or mainly use Excel. As such, PeMS_Tools produces nested folders of CSV files that follow a strict structural schema, but are accessible to any user. 
+
+## Instructions
+For now, [instructions.docx]( https://github.com/neverforgit/PeMS_Tools/blob/master/Instructions.docx) is the only written guidelines. It only covers the processing of batch downloading. Hopefully I will fill this in (AAC 16/08/03).
