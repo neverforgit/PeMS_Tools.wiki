@@ -10,7 +10,7 @@ The Caltrans PeMS website provides good graphical tools for analyzing individual
 
 The PeMS_Tools project addresses these issues. I have written everything with the intention of working with the 5-minute rollup data as the “raw” source. A big goal is to go from a simple linear trend line (e.g. average hourly speed) to something that captures variability.  
 
-![](https://photos.google.com/search/_tra_)
+![](https://goo.gl/photos/AWvNZXnGhQMuC7hX8)
 
 ## Database-free Design
 The end users for the data output are planners and engineers across various agencies and companies. These users may have different internal database systems and / or mainly use Excel. As such, PeMS_Tools produces nested folders of CSV files that follow a strict structural schema, but are accessible to any user. 
